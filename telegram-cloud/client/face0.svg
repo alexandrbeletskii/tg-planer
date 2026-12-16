@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="sasha"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#sasha)" stroke="#192542" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="24" fill="#98E5CE" stroke="none"/>
+    <path fill="#FF7858" d="M4 50q3-13 20-13t20 13Z"/>
+    <g transform="rotate(-5 24 24)">
+      <path fill="#FAA773" d="M19 33h11v7q-5 6-11 0Z"/>
+      <path fill="#FFC08F" d="M11 21q-6-2-4 4 1 4 5 4l3 4 21-1 1-4q4 0 4-5 0-4-4-2V11H11Z"/>
+      <path fill="#263257" d="M11 22Q6 15 10 9l-3-1q6-6 12-4l-1-3q9 3 12 2 7-3 7 4 5 4 0 15l-2 1-1-10q-11 4-19 0l-1 10Z"/>
+      <path fill="none" stroke="#63759D" d="M13 9q4-3 10-2m4 0 3-1"/>
+      <path fill="#243052" d="M12 22q3 0 3 5l4 2q6-5 11 0l4-2 2-6 2 1q1 9-4 15-9 6-17 1-6-4-5-16Z"/>
+      <path fill="none" stroke-width="2.1" d="M17 18q2-2 4-1m7 0 4 1"/>
+      <path stroke-width="3.1" d="M19 22v1.3M30 22v1.3"/>
+      <path fill="none" d="m25 22-1.6 3.2 2.4.5"/>
+      <path fill="#FFFBEC" d="M19.5 31q5 1 10-.6-4 9-10 .6Z"/>
+    </g>
+  </g>
+</svg>

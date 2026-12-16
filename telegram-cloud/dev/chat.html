@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Личные сообщения · Демо</title>
+  <link rel="stylesheet" href="/thousand.css" />
+  <style>
+    body {
+      background: #fff9eb;
+      max-width: 480px;
+      margin: auto;
+      padding: 0 15px;
+    }
+    header {
+      padding: 16px 0;
+    }
+    #input {
+      position: sticky;
+      top: 0;
+      background: #fff9eb;
+      padding: 10px 0;
+      margin: 0;
+      z-index: 1;
+    }
+    a {
+      color: #55419a;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+    section {
+      background: #fff;
+      border: 1px solid #ddd9d1;
+      border-radius: 4px 18px 18px;
+      margin: 10px 0;
+      padding: 15px;
+    }
+    section p {
+      white-space: pre-line;
+      overflow-wrap: anywhere;
+      margin: 0;
+    }
+    section button,
+    section a {
+      display: inline-block;
+      border-radius: 10px;
+      background: #e9e3ff;
+      font: 650 14px Onest;
+      color: #372c60;
+      margin: 8px 6px 0 0;
+      padding: 10px;
+    }
+    #send {
+      padding: 12px;
+      border-radius: 12px;
+    }
+  </style>
+  <header>
+    <img src="heard.svg" width="62" alt="" />
+    <h3>Чат с планером</h3>
+    <a id="app">Календарь →</a>
+  </header>
+  <nav></nav>
+  <p class="hint">
+    Локальная проверка. Сообщения остаются на этом компьютере. Сначала создайте
+    семью в календаре.
+  </p>
+  <form id="input" class="talk">
+    <input
+      required
+      maxlength="500"
+      placeholder="Завтра в 18:30 ужин"
+      aria-label="План"
+    /><button class="primary" id="send">Отправить</button>
+  </form>
+  <div class="preset">
+    <button id="start">/start</button><button id="stop">/stop</button
+    ><button id="example">Пример плана</button>
+  </div>
+  <div role="status"></div>
+  <div id="messages"></div>
+  <script type="module">
+    const $ = (s) => document.querySelector(s),
+      id = Number(new URLSearchParams(location.search).get("demo")) || 1;
+    $("#app").href = "/?demo=" + id;
+    for (const [i, name] of ["Саша", "Лиза", "Соня"].entries()) {
+      const a = document.createElement("a");
+      a.href = "/chat.html?demo=" + (i + 1);
+      a.textContent = (i + 1 === id ? "✓ " : "") + name;
+      $("nav").append(a);
+    }
+    let busy = false,
+      last;
+    async function load(input = {}) {
+      if (busy) return;
+      busy = true;
+      try {
+        const r = await fetch("/test/" + id, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...input, action: "demoChat" }),
+        });
+        const rows = await r.json();
+        if (!r.ok) throw Error(rows.message);
+        if (input.text) $("#input input").value = "";
+        if (last === JSON.stringify(rows)) return;
+        last = JSON.stringify(rows);
+        $("#messages").replaceChildren();
+        for (const msg of rows) {
+          const box = document.createElement("section"),
+            p = document.createElement("p");
+          p.textContent = msg.text;
+          box.append(p);
+          for (const b of msg.reply_markup?.inline_keyboard?.flat() || []) {
+            const el = document.createElement(b.url ? "a" : "button");
+            el.textContent = b.text;
+            if (b.url)
+              el.href =
+                "/?demo=" +
+                id +
+                "&startapp=" +
+                encodeURIComponent(
+                  new URL(b.url).searchParams.get("startapp") || "",
+                );
+            else
+              el.onclick = () =>
+                load({ id: msg.id, callback: b.callback_data });
+            box.append(el);
+          }
+          $("#messages").append(box);
+        }
+        $("[role=status]").textContent = rows.length
+          ? ""
+          : "Нажмите /start, чтобы включить напоминания.";
+      } catch (err) {
+        $("[role=status]").textContent = err.message;
+      } finally {
+        busy = false;
+      }
+    }
+    $("#input").onsubmit = (e) => {
+      e.preventDefault();
+      load({ text: $("#input input").value });
+    };
+    $("#start").onclick = () => load({ text: "/start" });
+    $("#stop").onclick = () => load({ text: "/stop" });
+    $("#example").onclick = () =>
+      load({ text: "Завтра в 18:30 забрать Лёву с тренировки" });
+    load();
+    setInterval(() => {
+      if (!document.hidden) load();
+    }, 2500);
+  </script>
+</html>

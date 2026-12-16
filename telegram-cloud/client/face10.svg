@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="curls"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#curls)" stroke="#192542" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55">
+    <circle cx="24" cy="24" r="24" fill="#AEE6D8" stroke="none"/>
+    <path fill="#393158" d="M8 36q-7-2-4-10-5-6 2-11-2-7 6-7 3-8 11-4 8-5 12 2 9-1 8 9 6 3 1 11 4 8-4 10-1 8-15 7T8 36Z"/>
+    <path fill="#FF75A3" d="M5 51Q7 38 24 38t19 13"/>
+    <path fill="#B56548" d="M19 30h10v9q-5 9-10 0Z"/>
+    <g transform="rotate(-6 24 24)">
+      <path fill="#C97E53" d="M11 21q-5 2-2 6l3 1q2 9 12 9t12-9q7-3 1-7l-1-6Q26 14 23 10q-1 6-12 7Z"/>
+      <path fill="#FECB48" d="M9 21C9 2 38 0 39 21 32 7 18 7 9 21Z"/>
+      <path stroke="#FFEB86" d="m14 14 5-4"/>
+      <path fill="none" d="M15 19q2-2 6-1m6 0q3-1 6 1"/>
+      <path stroke-width="2.65" d="m16 22 2 1v1.2m14-2.2-2 1v1.2"/>
+      <path fill="#FFF5DB" d="M19 28q5 1 10 0-4 10-10 0Z"/>
+      <g fill="#FFE675"><circle cx="10.5" cy="30" r="2.6"/><circle cx="37.5" cy="30" r="2.6"/></g>
+    </g>
+  </g>
+</svg>

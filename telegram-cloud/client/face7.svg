@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="star"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#star)" stroke="#192542" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+    <circle cx="24" cy="24" r="24" fill="#D5C1FF" stroke="none"/>
+    <g transform="rotate(-8 24 24)">
+      <path fill="#FFCD43" d="M22 6Q24 1 27 7l5 9 10 2q5 1 1 5l-8 7 2 10q1 5-4 2l-9-5-10 5q-4 3-3-2l2-10-8-8q-4-4 2-5l10-1Z"/>
+      <path fill="#273150" d="M10 21h12l-1 5q-6 7-10-1Zm16 0h12l-1 4q-4 8-10 1Z"/>
+      <path d="M22 22h4"/>
+      <path stroke="#FFF9DE" d="m16 23-2 2m18-2-2 2"/>
+      <path fill="none" stroke-width="2.1" d="M20 30q4 5 9-1"/>
+      <path d="M22 14l2-4" stroke="#FFF9DE" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>

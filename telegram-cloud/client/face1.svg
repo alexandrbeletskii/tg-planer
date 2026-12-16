@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="liza"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#liza)" stroke="#192542" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="24" fill="#FFD6A3" stroke="none"/>
+    <path fill="#3B3363" d="M17 11C12 8 15 2 21 2 28-2 38 5 31 12"/>
+    <path fill="none" stroke="#8A7196" d="M20 6q4-4 9 0"/>
+    <path fill="#FF6D74" d="M16 11q8-5 16 0v4H16Z"/>
+    <path fill="#3B3363" d="M11 16Q15 8 25 9q12 0 14 13l2 13q-16 7-33 0Z"/>
+    <path fill="#BA92FC" d="M4 50Q6 37 24 36q16 0 21 14Z"/>
+    <path fill="#F3A376" d="M19 32h10v8l-5 4-5-4Z"/>
+    <path fill="#FFD0AB" d="M12 23q-5-1-4 4 1 4 6 3 3 7 11 7 8-1 10-8 5 1 5-4-1-4-5-2-7-3-9-10-3 8-14 10Z"/>
+    <path fill="none" stroke-width="2.5" d="m16 23 2 1.5V26m14-3-2 1.5V26"/>
+    <path fill="none" d="M15 21q2-2 5-1m8-1q3-1 5 1"/>
+    <path stroke="#FF877B" stroke-width="2.5" d="M16 29h2m12-1h2"/>
+    <path fill="#F65B6A" d="M21 30q5 .4 7-1-1 7-7 1Z"/>
+    <g fill="#FFDD5E"><circle cx="11" cy="32" r="3"/><circle cx="37" cy="31" r="3"/></g>
+  </g>
+</svg>

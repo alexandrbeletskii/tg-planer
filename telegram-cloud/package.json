@@ -1,0 +1,31 @@
+{
+  "name": "telegram-cloud",
+  "private": true,
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0",
+    "playwright": "^1.66.0",
+    "wrangler": "^4.174.0"
+  },
+  "scripts": {
+    "deploy": "npm run build && tgcloud push",
+    "status": "tgcloud status",
+    "run": "tgcloud run",
+    "build": "node dev/build.js && node dev/check-client.js",
+    "test": "node --import ./dev/register.js --test dev/test.js dev/period.test.mjs",
+    "dev": "npm run build && PLANNER_LOCAL_DB=local.sqlite node --import ./dev/register.js dev/server.js",
+    "speech": "node dev/speech.js",
+    "test:browser": "npm run build && node dev/browser.cjs",
+    "host:build": "npm run build && node hosting/build.js",
+    "host:dev": "npm run host:build && wrangler dev --port 8790",
+    "host:deploy": "npm run host:build && wrangler deploy"
+  },
+  "type": "module",
+  "dependencies": {
+    "vosk-browser": "0.0.8"
+  },
+  "overrides": {
+    "vosk-browser": {
+      "uuid": "11.1.1"
+    }
+  }
+}

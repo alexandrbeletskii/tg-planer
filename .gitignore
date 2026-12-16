@@ -1,0 +1,15 @@
+.env
+data/
+__pycache__/
+*.sqlite*
+
+.dev/
+models/
+.venv/
+
+.DS_Store
+.env.*
+!.env.example
+*.zip
+*.pem
+*.key

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="leva"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#leva)" stroke="#192542" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="24" fill="#ACDEFF" stroke="none"/>
+    <path fill="#FFCD4A" d="M6 51q2-12 18-13 17 1 18 13Z"/>
+    <path fill="#FFE5C0" d="M19 36h10v5l-5 3-5-3Z"/>
+    <g transform="rotate(-7 24 24)">
+      <path fill="#FFD4A9" d="M10 22q-7-3-5 4 1 5 6 4c.5 11 25 14 26 0q5 1 6-4 1-6-5-4L36 10 12 9Z"/>
+      <path fill="#EB703D" d="M10 24Q6 20 8 15L5 16Q7 9 15 8l-3-4 9 2q5-5 12-3l-3 4q8-1 11 6l-4-1q4 7 0 12l-4-8-6 3 1-6q-5 6-13 7l1-5Z"/>
+      <path fill="none" stroke="#FFBD5A" stroke-width="2.2" d="m11 12 6-3m3 2 6-4"/>
+      <path stroke-width="3" d="M17 23v1.7M31 23v1.7"/>
+      <path stroke="#B94F34" stroke-width="1.9" d="M13 27h.2m3 2h.2m2-2h.2M29 28h.2m3 1h.2m2-2h.2"/>
+      <path fill="#3B2540" d="M18 30q6 1 12-1-4 11-12 1Z"/>
+      <path fill="#FFF9ED" stroke="none" d="m20 31 3 .1v2l-2-.3Zm5 .2 3-.7-1.2 2.1-1.8.4Z"/>
+    </g>
+  </g>
+</svg>

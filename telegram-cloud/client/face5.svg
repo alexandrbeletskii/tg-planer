@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="tails"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#tails)" stroke="#192542" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55">
+    <circle cx="24" cy="24" r="24" fill="#FFE088" stroke="none"/>
+    <path d="M5 52q2-14 19-14t19 14" fill="#D89BFF"/>
+    <g transform="rotate(-5 24 24)">
+      <path fill="#8E4332" d="M13 14C3 7-4 20 4 30q0-7 7-8m24-8c9-8 16 2 9 16-1-5-3-7-7-8"/>
+      <path fill="#FFD0A4" d="M10 23c-6-1-5 7 1 7 3 13 24 13 26 0 6 0 7-9 1-7C39 3 10 4 10 23Z"/>
+      <path fill="#A64F35" d="M10 23C5 1 41 2 38 23l-6-6 1 4-7-2-2-6-2 6-7 2 1-4Z"/>
+      <path fill="#FB6284" d="M11 14C0 12 8 1 12 8 17 4 18 14 11 14Zm26 0c10-1 5-12-1-6-5-4-6 6 1 6Z"/>
+      <path stroke-width="2.8" d="m15 24 2 1.5V27m16-3-2 1.5V27"/>
+      <path stroke="#F88B75" stroke-width="3" d="M14 30h2m16 0h2"/>
+      <path fill="#F27078" d="M20 30h8q-4 10-8 0Z"/>
+    </g>
+  </g>
+</svg>

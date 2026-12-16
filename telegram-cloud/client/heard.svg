@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" role="img" aria-labelledby="heard-title">
+  <title id="heard-title">Две реплики. Одна восклицает, другая растерянно слушает в наушниках.</title>
+  <g stroke="#142445" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <g id="speaking" transform="translate(0 -4)">
+      <path fill="#ff5835" d="M17 77C-9 56 9 13 46 11c26-2 46 13 46 35 1 24-21 44-55 41Q26 97 7 96q10-10 10-19Z"/>
+      <g transform="translate(-4 -1)"><path fill="none" stroke="white" stroke-width="4" d="M18 47q1-5 5-10"/>
+      <g fill="white" stroke-width="3.8">
+        <ellipse cx="68" cy="41" rx="12.5" ry="16" transform="rotate(-16 68 41)"/>
+        <ellipse cx="42" cy="43" rx="15" ry="16.3" transform="rotate(-16 42 44)"/>
+      </g>
+      <g fill="#142445" stroke="none">
+        <ellipse cx="47" cy="46" rx="6.5" ry="8.6"/>
+        <ellipse cx="72" cy="44" rx="5.3" ry="8"/>
+        <circle cx="46" cy="42" r="2.4" fill="white"/>
+        <circle cx="71" cy="41" r="2" fill="white"/>
+      </g>
+      <path d="m63 30 11-8M31 23l15 6" fill="none" stroke-width="4.3"/>
+      <path fill="#142445" stroke-width="3.7" d="M31 63q14 5 30-4 3 21-12 21-12 0-18-17Z"/>
+      <path fill="white" stroke="none" d="M36 66q10 2 22-4l-.5 5q-8 4-19 3Z"/>
+      <path fill="#ff5835" stroke="none" d="M42 74q8-5 14 1-6 5-14-1Z"/>
+      </g><path fill="none" d="M93 20l6-11m2 18 14-10m-10 20 16-2" stroke-width="5.8"/>
+    </g>
+    <g id="listening" transform="translate(0 2)">
+      <path fill="#142445" d="M72 75C59 70 52 77 51 91c-1 9 3 16 14 15Z"/>
+      <path fill="#ffce30" d="M64 80c4-18 20-29 43-24 23 4 35 23 30 49-1 8-6 15-12 20q2 10 10 17-18 0-29-10c-35 1-53-22-42-52Z"/>
+      <path fill="#ff5835" d="M61 82c0-27 21-44 48-39 25 4 39 23 34 54l-9-4c1-23-8-36-28-40-20-3-33 8-37 26Z"/>
+      <path fill="none" stroke-width="3" stroke="white" d="M78 54q10-8 24-6"/>
+      <path fill="#142445" d="M137 87q11 2 8 18-4 14-15 13l-4-3 5-29Z"/>
+      <path fill="#ff5835" stroke-width="4" d="M124 91c2-9 14-7 13 2-1 7-2 16-6 22-4 7-15 2-12-6Z"/>
+      <g fill="white" stroke-width="3.8">
+        <ellipse cx="78" cy="88" rx="14.3" ry="17.8" transform="rotate(10 78 88)"/>
+        <ellipse cx="107" cy="94" rx="16" ry="18.8" transform="rotate(10 107 94)"/>
+      </g>
+      <g fill="#142445" stroke="none">
+        <ellipse cx="75" cy="86" rx="6.9" ry="8.6"/>
+        <ellipse cx="102" cy="89" rx="7.3" ry="9.6"/>
+        <circle fill="white" cx="77" cy="83" r="2.4"/>
+        <circle fill="white" cx="104" cy="85" r="2.6"/>
+        <ellipse cx="88" cy="116" rx="5.6" ry="7.4" transform="rotate(14 88 116)"/>
+      </g>
+      <path fill="none" stroke-width="3.8" d="M81 65q4-3 10-1m16 4q6-1 10 4"/>
+    </g>
+  </g>
+</svg>

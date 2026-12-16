@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="mira"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#mira)" stroke="#192542" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="24" fill="#FFC9DB" stroke="none"/>
+    <path fill="#FFF9EC" d="M6 51q3-12 18-12t18 12"/>
+    <g transform="rotate(6 24 24)">
+      <path fill="#FFD5AE" d="M8 24Q8 9 24 9t16 15c6-1 5 9-1 8-3 13-27 13-30 0-6 1-7-9-1-8Z"/>
+      <path fill="none" stroke-width="2.3" d="M25 13Q18 13 19 7c1-7 12-5 10 0q-1 3-4 1"/>
+      <path stroke="#FF927F" stroke-width="4" d="M13 30h3m16 0h3"/>
+      <g fill="#192542" stroke="none">
+        <ellipse cx="17" cy="24" rx="2.7" ry="3.5"/><ellipse cx="31" cy="24" rx="2.7" ry="3.5"/>
+      </g>
+      <path stroke="#FFF7EF" stroke-width="1.65" d="M16.2 22.8h.1m14 0h.1"/>
+      <path fill="#6EE3CF" d="M24 30c-7-3-10 7-3 8h6c7-1 4-11-3-8Z"/>
+      <circle cx="24" cy="37" r="3.5" fill="#FFDF70"/>
+      <path stroke="#192542" stroke-width="2.4" d="M24 37h.1"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Я тебе 1000 раз говорила! · Семейный планер</title>
+    <link rel="stylesheet" href="type.css" />
+    <link rel="stylesheet" href="thousand.css" />
+    <link rel="stylesheet" href="avatars.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js?65"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header><button id="family"></button><button id="me"></button></header>
+      <aside>
+        <div class="logo">
+          <div>Я тебе<br /><em>1000 раз</em><br />говорила!</div>
+          <img src="heard.svg" alt="" /><span>Первый раз об этом слышу!</span>
+        </div>
+        <section id="dates"></section>
+      </aside>
+      <article>
+        <div id="filters"></div>
+        <div id="agenda"></div>
+        <footer>
+          <button id="add" class="primary">＋　Добавить план</button
+          ><button id="speak" aria-label="Добавить голосом"></button>
+        </footer>
+      </article>
+    </main>
+    <dialog>
+      <button aria-label="Закрыть" id="close">×</button>
+      <section id="content"></section>
+    </dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>

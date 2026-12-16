@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="grandpa"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#grandpa)" stroke="#192542" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55">
+    <circle cx="24" cy="24" r="24" fill="#BDE899" stroke="none"/>
+    <path fill="#598BDB" d="M3 52Q5 38 24 38t21 14"/>
+    <g transform="rotate(4 24 24)">
+      <path fill="#F6BC87" d="M10 22Q5 20 6 25q1 5 6 5c2 15 22 16 24 0 7 0 7-10 2-8C43 1 6 2 10 22Z"/>
+      <path fill="#E0ECFC" d="M11 25Q4 18 9 10l5 5Zm26 0q7-7 2-15l-5 5Z"/>
+      <path fill="#F67A46" d="M6 14C10-1 33 0 41 12l-4 5q-14-4-31-3Z"/>
+      <path fill="#C94B34" d="M5 12q18-3 34 2-7 6-18 2-8-3-16-2Z"/>
+      <path d="M18 8q5-6 12-3" stroke="#FFC869" fill="none"/>
+      <path stroke-width="3" d="M18 22v1.4M30 22v1.4"/>
+      <path fill="none" d="M20 35q4 3 8 0"/>
+      <path fill="#EFF3FA" d="M24 28C18 24 15 33 10 29c1 9 11 5 14 2 3 3 13 7 14-2-5 4-8-5-14-1Z"/>
+      <ellipse fill="#FA9B78" cx="24" cy="26" rx="3.3" ry="2.4"/>
+    </g>
+  </g>
+</svg>

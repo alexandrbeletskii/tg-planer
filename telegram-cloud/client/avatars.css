@@ -1,0 +1,117 @@
+.avatar-edit {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  margin: 0 -5px;
+  border-radius: 50%;
+}
+.avatar-edit::after {
+  content: "✎";
+  position: absolute;
+  bottom: 1px;
+  right: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--blue, #222443);
+  font: bold 13px/17px sans-serif;
+}
+.face {
+  border-radius: 50%;
+}
+.face.avatar-initials {
+  display: grid;
+  place-items: center;
+  color: var(--blue, #222443);
+  font: 800 13px/1 Onest, sans-serif;
+  letter-spacing: -0.03em;
+}
+.avatar-tone-0 { background: #acdeff; }
+.avatar-tone-1 { background: #ffd6a3; }
+.avatar-tone-2 { background: #98e5ce; }
+.avatar-tone-3 { background: #d6c7ff; }
+.avatar-tone-4 { background: #ffc9db; }
+.avatar-tone-5 { background: #ffdf76; }
+.avatar-tone-6 { background: #c7e996; }
+.avatar-picker {
+  min-inline-size: 0;
+  padding: 0;
+  border: 0;
+  margin: 14px 0 18px;
+}
+.avatar-picker legend {
+  font-size: 13px;
+  padding: 0;
+}
+.avatar-picker small {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #625f70;
+}
+.avatar-choices {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px 2px;
+  margin-top: 6px;
+}
+.avatar-choices .avatar-option {
+  display: grid;
+  place-items: center;
+  position: relative;
+  margin: 0;
+  min-height: 50px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.avatar-option input[type="radio"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.avatar-option .avatar-sample {
+  position: relative;
+  margin: 0;
+  width: min(44px, 85%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.avatar-sample .face {
+  width: 100%;
+  height: 100%;
+}
+.avatar-option input:checked + .avatar-sample {
+  outline: 2px solid var(--blue, #222443);
+  outline-offset: 2px;
+}
+.avatar-option input:checked + .avatar-sample::after {
+  content: "✓";
+  position: absolute;
+  bottom: -2px;
+  right: -3px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--blue, #222443);
+  color: #fff;
+  text-align: center;
+  font: bold 12px/17px sans-serif;
+}
+.avatar-option input:focus-visible + .avatar-sample {
+  box-shadow: 0 0 0 6px var(--butter, #ffda55);
+}
+@media (max-width: 350px) {
+  .avatar-choices {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

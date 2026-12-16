@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs><clipPath id="gran"><circle cx="24" cy="24" r="24"/></clipPath></defs>
+  <g clip-path="url(#gran)" stroke="#192542" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55">
+    <circle cx="24" cy="24" r="24" fill="#FFBFCB" stroke="none"/>
+    <path fill="#8967D8" d="M3 52q0-14 21-14t21 14"/>
+    <path fill="#FFDBAF" d="M18 31h12v8q-6 9-12 0Z"/>
+    <g transform="rotate(-4 24 24)">
+      <path fill="#E9F0FF" d="M11 30Q2 26 7 18q-3-7 5-9 2-7 11-5 8-4 13 4 8 2 6 10 4 8-4 12Z"/>
+      <path fill="#FFD1A1" d="M12 22q-5 0-3 5 1 3 4 2 1 9 11 9 10-1 12-9 6 0 4-6l-4-2q-7 0-11-9-4 8-13 8Z"/>
+      <path stroke="#8798BF" fill="none" d="M11 16q5 0 8-5m10-3q3 7 9 8"/>
+      <g fill="#FFF6DB"><circle cx="16.4" cy="23.7" r="5.8"/><circle cx="31.6" cy="23.7" r="5.8"/><path d="M22 23h4"/></g>
+      <path stroke-width="2.8" d="M17 23v1.2M31 23v1.2"/>
+      <path fill="none" d="M21 31q3 4 6 0"/>
+      <path stroke="#FF847B" stroke-width="2.5" d="M15 31h1m16 0h1"/>
+      <g fill="#FFCF49"><circle cx="10" cy="31" r="2.3"/><circle cx="38" cy="31" r="2.3"/></g>
+    </g>
+  </g>
+</svg>
